@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+codeparcel-output/
+custom-export/
+test-artifacts-registry/
+*.log
+*.zip
+*.7z
+*.tar
+*.tar.gz
